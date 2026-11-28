@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+streamlit.log
+.env
+*.db
+.abacus.donotdelete
