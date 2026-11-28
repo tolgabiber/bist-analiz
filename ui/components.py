@@ -20,11 +20,9 @@ CSS = """
   .baslik{font-size:1.7rem}
   .fiyat{font-size:1.3rem}
 }
-:root{--kutu-bg:#ffffff;--metin:#151515;--metin-soluk:#303030}
-@media (prefers-color-scheme: dark){
-  :root{--kutu-bg:#121821;--metin:#e8edf5;--metin-soluk:#b8c0cc}
-  .kutu{box-shadow:0 0 0 1px rgba(255,255,255,0.04) inset}
-}
+/* .streamlit/config.toml temayı hep koyu yapıyor; renkler cihaz ayarına değil temaya bağlı */
+:root{--kutu-bg:#121821;--metin:#e8edf5;--metin-soluk:#b8c0cc}
+.kutu{box-shadow:0 0 0 1px rgba(255,255,255,0.04) inset}
 </style>
 """
 
